@@ -1,31 +1,20 @@
-Mini RAG - AI-Powered Document Q&A System
+# Mini RAG – PDF Question Answering (in progress)
 
-About the Project
+A small Retrieval-Augmented Generation app I'm building to learn how RAG works end to end.
 
-This is a mini Retrieval-Augmented Generation (RAG) application created as a learning and development module inside my RAGFlow fork.
+## Status
+🚧 Early development. Code is not yet committed.
 
-The application allows users to upload PDF documents and ask questions based on the document content.
+## Planned features
+- Upload a PDF and extract its text
+- Split text into chunks and embed them into a FAISS index
+- Retrieve the most relevant chunks for a question
+- Generate an answer with an LLM, grounded in those chunks
+- Simple Streamlit interface
 
-Features
+## Tech stack
+Python, Streamlit, LangChain, FAISS, an LLM API
 
-- Upload PDF documents
-- Extract text from PDFs
-- Ask questions in natural language
-- Retrieve relevant information
-- Generate answers based on document content
-
-Technologies Used
-
-- Python
-- Streamlit
-- LangChain
-- FAISS
-- Large Language Models (LLMs)
-
-Project Goal
-
-To understand how Retrieval-Augmented Generation works and build a practical AI-based document question-answering application.
-
-Developer Contribution
-
-This mini-project is being developed and customized separately within my RAGFlow fork.
+## Background
+Before building this, I studied the ingestion and chunking pipeline of
+[RAGFlow](https://github.com/infiniflow/ragflow) (open source, by InfiniFlow).
